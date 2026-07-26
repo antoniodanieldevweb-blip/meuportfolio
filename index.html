@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daniel Costa | Desenvolvedor Web</title>
+<meta name="description" content="Daniel Costa — Desenvolvedor Web focado em interfaces performáticas, acessíveis e memoráveis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Botão flutuante voltar ao topo -->
+<button class="back-to-top" id="backToTop" aria-label="Voltar ao início">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+</button>
+
+<!-- Navegação -->
+<nav class="nav" id="mainNav">
+  <ul class="nav-list">
+    <li><a href="#inicio" class="nav-link" data-section="inicio">Início</a></li>
+    <li><a href="#sobre" class="nav-link" data-section="sobre">Sobre</a></li>
+    <li><a href="#projetos" class="nav-link" data-section="projetos">Projetos</a></li>
+    <li><a href="#contatos" class="nav-link" data-section="contatos">Contatos</a></li>
+  </ul>
+</nav>
+
+<main>
+
+  <!-- ================= HERO / INÍCIO ================= -->
+  <section id="inicio" class="section hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+
+    <div class="container hero-container">
+      <p class="eyebrow reveal">
+        <span class="eyebrow-dash">—</span>
+        <span class="eyebrow-muted">PORTFÓLIO</span>
+        <span class="eyebrow-dot">·</span>
+        <span class="eyebrow-accent">DESENVOLVEDOR WEB</span>
+      </p>
+
+      <h1 class="hero-title reveal">
+        <span class="line line-cream">Criando</span>
+        <span class="line line-accent-wrap">
+          <span class="line-accent">Experiências</span>
+          <span class="hero-orb" aria-hidden="true"><span class="hero-orb-dot"></span></span>
+        </span>
+        <span class="line line-cream">Digitais</span>
+      </h1>
+
+      <p class="hero-desc reveal">
+        Daniel Costa — Desenvolvedor Web focado em interfaces performáticas, acessíveis e memoráveis. Transformo ideias em Sites que as pessoas amam usar.
+      </p>
+    </div>
+
+    <div class="hero-footer">
+      <a href="#sobre" class="scroll-cue" aria-label="Rolar para a próxima seção">
+        <span>ROLAR</span>
+        <span class="scroll-cue-circle">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><polyline points="19 12 12 19 5 12"></polyline></svg>
+        </span>
+      </a>
+      <p class="hero-status">SANTA CATARINA · BR — DISPONÍVEL PARA PROJETOS</p>
+    </div>
+  </section>
+
+  <!-- ================= FAIXA DE TECNOLOGIAS ================= -->
+  <div class="marquee-strip reveal" aria-label="Tecnologias e valores de trabalho">
+    <div class="marquee-track">
+      <div class="marquee-group">
+        <span class="marquee-item marquee-item-outline">Criatividade &amp; Código</span>
+        <svg class="marquee-sep" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0 L14.2 9.8 L24 12 L14.2 14.2 L12 24 L9.8 14.2 L0 12 L9.8 9.8 Z"></path></svg>
+        <span class="marquee-item marquee-item-solid">React</span>
+        <svg class="marquee-sep" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0 L14.2 9.8 L24 12 L14.2 14.2 L12 24 L9.8 14.2 L0 12 L9.8 9.8 Z"></path></svg>
+        <span class="marquee-item marquee-item-outline">Performance em primeiro lugar</span>
+        <svg class="marquee-sep" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0 L14.2 9.8 L24 12 L14.2 14.2 L12 24 L9.8 14.2 L0 12 L9.8 9.8 Z"></path></svg>
+        <span class="marquee-item marquee-item-solid">Next.js</span>
+        <svg class="marquee-sep" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0 L14.2 9.8 L24 12 L14.2 14.2 L12 24 L9.8 14.2 L0 12 L9.8 9.8 Z"></path></svg>
+        <span class="marquee-item marquee-item-outline">Design que converte</span>
+        <svg class="marquee-sep" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0 L14.2 9.8 L24 12 L14.2 14.2 L12 24 L9.8 14.2 L0 12 L9.8 9.8 Z"></path></svg>
+        <span class="marquee-item marquee-item-solid">JavaScript</span>
+        <svg class="marquee-sep" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0 L14.2 9.8 L24 12 L14.2 14.2 L12 24 L9.8 14.2 L0 12 L9.8 9.8 Z"></path></svg>
+        <span class="marquee-item marquee-item-outline">Detalhe é tudo</span>
+        <svg class="marquee-sep" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0 L14.2 9.8 L24 12 L14.2 14.2 L12 24 L9.8 14.2 L0 12 L9.8 9.8 Z"></path></svg>
+        <span class="marquee-item marquee-item-solid">HTML5</span>
+        <svg class="marquee-sep" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0 L14.2 9.8 L24 12 L14.2 14.2 L12 24 L9.8 14.2 L0 12 L9.8 9.8 Z"></path></svg>
+        <span class="marquee-item ma
+        rquee-item-outline">Código limpo</span>
+        <svg class="marquee-sep" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0 L14.2 9.8 L24 12 L14.2 14.2 L12 24 L9.8 14.2 L0 12 L9.8 9.8 Z"></path></svg>
+        <span class="marquee-item marquee-item-solid">CSS3</span>
+        <svg class="marquee-sep" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0 L14.2 9.8 L24 12 L14.2 14.2 L12 24 L9.8 14.2 L0 12 L9.8 9.8 Z"></path></svg>
+      </div>
+      <div class="marquee-group" aria-hidden="true">
+        <span class="marquee-item marquee-item-outline">Criatividade &amp; Código</span>
+        <svg class="marquee-sep" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0 L14.2 9.8 L24 12 L14.2 14.2 L12 24 L9.8 14.2 L0 12 L9.8 9.8 Z"></path></svg>
+        <span class="marquee-item marquee-item-solid">React</span>
+        <svg class="marquee-sep" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0 L14.2 9.8 L24 12 L14.2 14.2 L12 24 L9.8 14.2 L0 12 L9.8 9.8 Z"></path></svg>
+        <span class="marquee-item marquee-item-outline">Performance em primeiro lugar</span>
+        <svg class="marquee-sep" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0 L14.2 9.8 L24 12 L14.2 14.2 L12 24 L9.8 14.2 L0 12 L9.8 9.8 Z"></path></svg>
+        <span class="marquee-item marquee-item-solid">Next.js</span>
+        <svg class="marquee-sep" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0 L14.2 9.8 L24 12 L14.2 14.2 L12 24 L9.8 14.2 L0 12 L9.8 9.8 Z"></path></svg>
+        <span class="marquee-item marquee-item-outline">Design que converte</span>
+        <svg class="marquee-sep" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0 L14.2 9.8 L24 12 L14.2 14.2 L12 24 L9.8 14.2 L0 12 L9.8 9.8 Z"></path></svg>
+        <span class="marquee-item marquee-item-solid">JavaScript</span>
+        <svg class="marquee-sep" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0 L14.2 9.8 L24 12 L14.2 14.2 L12 24 L9.8 14.2 L0 12 L9.8 9.8 Z"></path></svg>
+        <span class="marquee-item marquee-item-outline">Detalhe é tudo</span>
+        <svg class="marquee-sep" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0 L14.2 9.8 L24 12 L14.2 14.2 L12 24 L9.8 14.2 L0 12 L9.8 9.8 Z"></path></svg>
+        <span class="marquee-item marquee-item-solid">HTML5</span>
+        <svg class="marquee-sep" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0 L14.2 9.8 L24 12 L14.2 14.2 L12 24 L9.8 14.2 L0 12 L9.8 9.8 Z"></path></svg>
+        <span class="marquee-item marquee-item-outline">Código limpo</span>
+        <svg class="marquee-sep" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0 L14.2 9.8 L24 12 L14.2 14.2 L12 24 L9.8 14.2 L0 12 L9.8 9.8 Z"></path></svg>
+        <span class="marquee-item marquee-item-solid">CSS3</span>
+        <svg class="marquee-sep" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0 L14.2 9.8 L24 12 L14.2 14.2 L12 24 L9.8 14.2 L0 12 L9.8 9.8 Z"></path></svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= SOBRE ================= -->
+  <section id="sobre" class="section about">
+    <div class="container">
+      <p class="eyebrow-tag reveal">(SOBRE)</p>
+      <div class="section-rule reveal"></div>
+
+      <div class="about-grid">
+        <div class="about-left reveal">
+          <div class="about-photo">
+            <div class="about-photo-placeholder">
+              <img src="images/sobre.jpeg" alt="">
+            </div>
+          </div>
+          <p class="about-photo-caption">DANIEL COSTA — DEV WEB</p>
+
+          <div class="stats-grid">
+            <div class="stat">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Compromisso e qualidade</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">10+</span>
+              <span class="stat-label">Projetos desenvolvidos</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">SEO</span>
+              <span class="stat-label">Boas práticas para o Google</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">UI/UX</span>
+              <span class="stat-label">Interfaces modernas</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-right">
+          <h2 class="about-heading reveal">código com <span class="text-accent">alma</span> de designer.</h2>
+
+          <div class="feature-list">
+            <div class="feature-item reveal">
+              <span class="feature-number">01</span>
+              <div class="feature-content">
+                <h3>Código com propósito</h3>
+                <p>Escrevo Código limpo e escalável. Cada linha existe por um motivo — performance, clareza e manutenção pensadas desde o primeiro commit.</p>
+              </div>
+            </div>
+            <div class="feature-item reveal">
+              <span class="feature-number">02</span>
+              <div class="feature-content">
+                <h3>Design que sente</h3>
+                <p>Acredito que a melhor tecnologia é invisível. Trabalho na fronteira entre Código e design para criar experiências fluidas e emocionais.</p>
+              </div>
+            </div>
+            <div class="feature-item reveal">
+              <span class="feature-number">03</span>
+              <div class="feature-content">
+                <h3>Detalhe é tudo</h3>
+                <p>Micro-interações, tipografia precisa e movimento intencional. São os detalhes que separam um site funcional de uma experiência inesquecível.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJETOS ================= -->
+  <section id="projetos" class="section projects">
+    <div class="container">
+      <div class="projects-top">
+        <div>
+          <p class="eyebrow-tag reveal">(PROJETOS)</p>
+          <div class="section-rule reveal"></div>
+        </div>
+        <span class="section-index reveal">06</span>
+      </div>
+
+      <h2 class="projects-heading reveal">Trabalhos selecionados que <span class="text-accent">definem</span> o meu ofício.</h2>
+
+      <div class="projects-grid">
+        <article class="project-card project-card-large reveal">
+          <div class="project-media project-media-1">
+        <img src="images/confeitaliz2.png" alt="Projeto Confeitaliz">
+          </div>
+          <div class="project-info">
+            <p class="project-tag">SITE · CARDAPIO</p>
+            <h3 class="project-title">ConfeitAliz Confeitaria</h3>
+            <div class="project-stack">
+              <span class="pill">HTML</span>
+              <span class="pill">CSS3</span>
+              <span class="pill">JavaScript</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-media project-media-2">
+           <img src="images/marinaalves.jpeg" alt="Projeto Marina Alves">
+          </div>
+          <div class="project-info">
+            <p class="project-tag">LANDING PAGE · WHATSAPP</p>
+            <h3 class="project-title">Marina Alves Nails</h3>
+            <div class="project-stack">
+              <span class="pill">HTML</span>
+              <span class="pill">CSS3</span>
+              <span class="pill">JAVASCRIPT</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-media project-media-3">
+            <img src="images/vantyx.jpeg" alt="Projeto de Carros">
+          </div>
+          <div class="project-info">
+            <p class="project-tag">SITE · CARROS</p>
+            <h3 class="project-title">VANTYX</h3>
+            <div class="project-stack">
+              <span class="pill">HTML</span>
+              <span class="pill">CSS3</span>
+              <span class="pill">JAVASCRIPT</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTATOS ================= -->
+  <section id="contatos" class="section contact">
+    <div class="container">
+      <p class="eyebrow-tag reveal">(CONTATOS)</p>
+      <div class="section-rule reveal"></div>
+
+      <div class="contact-grid">
+        <div class="contact-left reveal">
+          <h2 class="contact-heading">
+            Vamos criar algo <span class="text-accent contact-heading-accent">juntos<span class="contact-orb"><span class="contact-orb-dot"></span></span></span>.
+          </h2>
+          <p class="contact-desc">Tem um projeto em mente ou apenas quer trocar uma ideia? Preencha o formulário e responderei o mais rápido possível.</p>
+
+          <div class="contact-info">
+            <div>
+              <p class="contact-label">E-MAIL</p>
+              <a href="mailto:ola@danielcosta.dev" class="contact-value">ola@danielcosta.dev</a>
+            </div>
+            <div>
+              <p class="contact-label">LOCALIZAÇÃO</p>
+              <p class="contact-value">São Paulo, Brasil</p>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="#" class="social-link">GitHub</a>
+            <a href="#" class="social-link">LinkedIn</a>
+            <a href="#" class="social-link">Dribbble</a>
+            <a href="#" class="social-link">Twitter/X</a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-field">
+            <label for="name">NOME</label>
+            <input type="text" id="name" name="name" placeholder="Seu nome" required>
+          </div>
+          <div class="form-field">
+            <label for="email">E-MAIL</label>
+            <input type="email" id="email" name="email" placeholder="voce@email.com" required>
+          </div>
+          <div class="form-field">
+            <label for="subject">ASSUNTO</label>
+            <input type="text" id="subject" name="subject" placeholder="Sobre o quê?" required>
+          </div>
+          <div class="form-field">
+            <label for="message">MENSAGEM</label>
+            <textarea id="message" name="message" rows="3" placeholder="Conte sobre o seu projeto..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit">
+            <span class="btn-text">Enviar mensagem</span>
+            <span class="btn-icon">→</span>
+          </button>
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
